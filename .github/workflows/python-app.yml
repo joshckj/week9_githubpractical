@@ -25,11 +25,11 @@ jobs:
         python-version: "3.13"
     - name: Install dependencies
       run: |
-        # install requirements.txt
+        pip install -r requirements.txt # install requirements.txt
     - name: Run Python Script
       run: |
         # run python script
-       
+        python extractor.py --file cookbook.pdf 
   
   
 
